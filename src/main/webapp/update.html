@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Employee</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef3ff;
+            text-align: center;
+            margin-top: 40px;
+        }
+        .box {
+            background: white;
+            padding: 25px;
+            width: 350px;
+            margin: auto;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.25);
+        }
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+        }
+        button, input[type="submit"] {
+            padding: 10px 20px;
+            border: none;
+            background-color: #ff8800;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        button:hover, input[type="submit"]:hover {
+            background-color: #e06e00;
+        }
+    </style>
+</head>
+<body>
+<h2>Update Employee</h2>
+
+<div class="box">
+    <form action="updateEmp" method="post">
+        <input type="number" name="id" placeholder="Enter Employee ID" required><br>
+        <input type="text" name="name" placeholder="Enter New Name" required><br>
+        <input type="submit" value="Update Employee">
+    </form>
+</div>
+
+</body>
+</html>

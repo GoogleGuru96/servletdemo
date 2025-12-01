@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View All Employees</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e9f9e9;
+            text-align: center;
+            margin-top: 60px;
+        }
+        button {
+            padding: 12px 22px;
+            font-size: 18px;
+            cursor: pointer;
+            border: none;
+            background-color: #28a745;
+            color: white;
+            border-radius: 6px;
+        }
+        button:hover {
+            background-color: #1f8838;
+        }
+    </style>
+</head>
+<body>
+
+<h2>View All Employee Records</h2>
+
+<!-- Button triggers GET call to your servlet -->
+<form action="getAll" method="get">
+    <button type="submit">Show All Employees</button>
+</form>
+
+</body>
+</html>
